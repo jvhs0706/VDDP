@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Scratch outputs
+*.csv
+!/data/*.csv
+plots/*.png
+

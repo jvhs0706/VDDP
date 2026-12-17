@@ -1,0 +1,6 @@
+/target
+*.rs.bk
+/*.csv
+!baseline/results/**/*.csv
+!plotting/data/*.csv
+!logs/*.csv

@@ -1,0 +1,5 @@
+Time Taken generate 262144 coins; 53483 ms
+131489
+Creating 1000000 + 262144 = 1262144 random commitments (points on the curve)
+Starting to aggregate
+Time Taken to add 1000000 + 262144 = 1262144 integers; 252 ms

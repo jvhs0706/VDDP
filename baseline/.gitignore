@@ -1,0 +1,9 @@
+# Build outputs of the baseline implementations (sources, lockfiles, scripts and
+# result CSVs are tracked).
+/vdbm/target/
+/emp-samplers/build/
+/emp-samplers/_deps/
+/emp-samplers/CMakeFiles/
+/emp-samplers/CMakeCache.txt
+/emp-samplers/emp-install/
+__pycache__/
